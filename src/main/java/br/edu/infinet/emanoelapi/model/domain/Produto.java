@@ -1,17 +1,17 @@
 package br.edu.infinet.emanoelapi.model.domain;
 
 public class Produto {
-	private Double kgaluminio;
-	private Double kgferro;
-	private Double kgcobre;
-	private Double kgarrafapet;
+	private double kgaluminio;
+	private double kgferro;
+	private double kgcobre;
+	private double kgarrafapet;
 
-	produto = new produto(Produto);
+	Produto = new produto(Produto);
 	
 	@Override
 	public String toString() {
-		// TODO Auto-generated method stub
-		return ("%2f,%2f,%2f,%2f");
+		
+		return("%2f,%2f,%2f,%2f","Kg aluminio","Kg ferro","Kg cobre", "Kg garrafa pet" );
 	}
 	
 	

@@ -30,10 +30,10 @@ public class UsuarioLoader implements ApplicationRunner{
 			
 			Usuario usuario = new Usuario();
 			
-			usuario.nome = campos [0];
-			usuario.cpf = Integer.valueOf(campos[1]);
-			usuario.cash = Double.valueOf(campos[2]);
-			usuario.ativo = Boolean.valueOf(campos[3]);
+			usuario.setNome(campos[0]);
+			usuario.setInscricao (Integer.valueOf(campos[1]));
+			usuario.setCash (Double.valueOf(campos[2]));
+			usuario.setAtivo (Boolean.valueOf(campos[3]));
 			
 			System.out.println(usuario);
 			linha = leitura.readLine();

@@ -9,6 +9,21 @@ public abstract class Pessoa {
 	private String telefone;
 	
 	
+	//criação do construtor
+	
+	
+	@Override
+	public String toString() {
+		return String.format("%s - %s - %s - %s",nome, email, cpf, telefone);
+		
+	}
+	
+	public String ObterTipo() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+	
+	
 	public String getNome() {
 		return nome;
 	}
@@ -41,13 +56,10 @@ public abstract class Pessoa {
 		this.telefone = telefone;
 	}
 
-	@Override
-	public String toString() {
-		// TODO Auto-generated method stub
-		return super.toString();
-	}
+
 	
-	public abstract String ObterTipo();
+
+	
 		
 	
 	

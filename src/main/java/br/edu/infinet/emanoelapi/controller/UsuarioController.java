@@ -14,13 +14,14 @@ public class UsuarioController {
 	@GetMapping
 	public Usuario obterUsuario() {
 		Usuario usuario = new Usuario();
-		usuario.nome = "Emanoel";
-		usuario.cpf = 123456789;
-		usuario.cash = 120.00;
-		usuario.ativo = true;
-		return usuario; 
+		usuario.setNome("Gundher");
+		usuario.setInscricao (987);
+		usuario.setCash (120.00);
+		usuario.setAtivo (true);
+		
+	return usuario; 
 	}
 	
-// bom dia 
+ 
 	
 }

@@ -1,10 +1,14 @@
 package br.edu.infinet.emanoelapi.model.domain;
 
 public class Endereco {
-// vincular endereços motorista e usuário
+
+	
+	// vincular endereços motorista e usuário
 	
 	private String cep;
 	private String localidade;
+	
+	
 	public String getCep() {
 		return cep;
 	}
